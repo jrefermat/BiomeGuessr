@@ -1,40 +1,25 @@
 # BiomeGuessr
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Built With](https://img.shields.io/badge/Built%20With-React%20%7C%20Tailwind%20CSS-purple)](#)
+A geography guessing game: study a photo, drop a pin, score points. A UI and product-craft project.
 
-**[BiomeGuessr](https://biomeguessr.bolt.host)** is an interactive, web based geography and spatial identification game. Test your knowledge of global ecosystems, vegetation patterns, and microclimates by analyzing aerial imagery and pinpointing biomes across the globe.
+**[Play it](https://biomeguessr.bolt.host)** · GitHub Pages: _placeholder, not set up_
 
----
-
-## Game Overview
-
-Players are given 5 distinct locations per game round. The primary objective is to accurately identify the ecological biome class while guessing as close to the target coordinates as possible on a global map.
-
-### Key Features
-* **Aerial Location Inspection:** Analyze bird's-eye photos to detect environmental cues like canopy density, soil color, and topography.
-* **Dual Mechanic Guessing:** Place a pin on the world map based on the photo's geographical features.
-* **Dynamic Scoring System:** Earn up to **25,000 points** per game. The majority of points are awarded for accurate biome classification, with bonus points awarded for proximity.
-* **Diverse Ecological Categories:** Includes biomes such as Tropical Rainforest, Tundra, Mediterranean Scrub, Boreal Forest, Temperate Grasslands, and more.
-
----
+## Features
+- Five rounds, up to 25,000 points
+- Scoring combines a biome match with distance from the true location
+- Optional hints, result map and shared leaderboard
+- Biomes (tropical, arid, temperate, boreal, polar) are approximated from latitude alone
 
 ## Tech Stack
-
-* **Frontend Framework:** [React](https://reactjs.org/)
-* **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-* **Icons & UI Elements:** Lucide React
-* **Build Tool:** Vite / Webpack
-
----
+React, TypeScript, Vite, Tailwind CSS, Leaflet, Supabase, Lucide icons. Photos from Pexels.
 
 ## Run Locally
+Create a `.env` file with `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`, apply the SQL in `supabase/migrations/`, then:
 
-Have [Node.js](https://nodejs.org/) (v16 or higher) installed on your system.
+```bash
+npm install
+npm run dev
+```
 
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/jrefermat/BiomeGuessr.git](https://github.com/jrefermat/BiomeGuessr.git)
-   cd BiomeGuessr
+## License
+[MIT](LICENSE)
